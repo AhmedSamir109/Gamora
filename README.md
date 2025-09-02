@@ -9,12 +9,10 @@ A Game Management Web Application with full CRUD operations for games, categorie
 - Clean separation of concerns with Controllers, Services, ViewModels, and Data layers
 
 ### Tech Stack
-- **Backend**: ASP.NET Core 8.0 MVC (C#)
-- **ORM**: Entity Framework Core (SQL Server provider)
+- **Backend**: ASP.NET Core 8.0 MVC (C#), EF Core, Linq 
 - **Database**: Microsoft SQL Server
 - **Frontend**: Razor Views, HTML, CSS, JavaScript
 - **UI Libraries**: Bootstrap Icons, Select2, SweetAlert2 (managed via LibMan)
-- **Build/Tools**: .NET SDK 8, LibMan
 
 ### Architecture
 - **Controllers**: Handle HTTP requests and route to services
